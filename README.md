@@ -1,6 +1,6 @@
-# AI Email Generator
+# Email Generator
 
-[![CI](https://github.com/Gagandeep254/ai-email-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/Gagandeep254/ai-email-generator/actions/workflows/ci.yml)
+[![CI](https://github.com/Gagandeep254/email-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/Gagandeep254/email-generator/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B)
@@ -74,8 +74,8 @@ Problems I had to solve along the way:
 ## Getting started
 
 ```bash
-git clone https://github.com/Gagandeep254/ai-email-generator.git
-cd ai-email-generator
+git clone https://github.com/Gagandeep254/email-generator.git
+cd email-generator
 python -m venv .venv
 .venv\Scripts\activate          # macOS/Linux: source .venv/bin/activate
 pip install -e ".[dev]"
@@ -137,7 +137,7 @@ explanation, every check, and which key points were covered.
 ## Project structure
 
 ```
-ai-email-generator/
+email-generator/
 ├── src/email_agent/
 │   ├── agent.py          # plan, write, polish, review, revise
 │   ├── checks.py         # email rules, score and report
@@ -179,7 +179,7 @@ runs them on Python 3.11 to 3.13.
 - Gmail and Outlook drafts directly from the app
 - A sequence mode for follow-ups spaced over several days
 - Part of the upcoming **AI Integration Platform**, together with the Blog Writing Agent,
-  LinkedIn Post Generator and AI App Builder
+  LinkedIn Post Generator and App Builder
 
 ## Author
 

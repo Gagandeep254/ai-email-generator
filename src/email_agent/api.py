@@ -13,7 +13,7 @@ from email_agent.llm import LLM, LLMError, build_llm
 from email_agent.models import EmailRequest, EmailSet
 
 app = FastAPI(
-    title="AI Email Generator",
+    title="Email Generator",
     version=__version__,
     description="Writes clear, ready-to-send emails from a few bullet points, checked for "
                 "completeness, tone and length and reviewed by an AI editor.",

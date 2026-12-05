@@ -1,4 +1,4 @@
-"""Streamlit UI for the AI Email Generator.  Run:  streamlit run app/streamlit_app.py"""
+"""Streamlit UI for the Email Generator.  Run:  streamlit run app/streamlit_app.py"""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from email_agent.models import Email, EmailRequest, EmailSet, EmailType, Length,
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
-st.set_page_config(page_title="AI Email Generator", page_icon="✉️", layout="wide")
+st.set_page_config(page_title="Email Generator", page_icon="✉️", layout="wide")
 
 STATUS_ICON = {"Passed": "✅", "Failed": "❌", "Warning": "⚠️"}
 CRITERIA_LABELS = {"clarity": "Clarity", "tone": "Tone", "completeness": "Completeness",
@@ -119,7 +119,7 @@ def show_result(result: EmailSet) -> None:
                 show_report(email)
 
 
-st.title("✉️ AI Email Generator")
+st.title("✉️ Email Generator")
 st.caption("Turns a goal and a few bullet points into clear, ready-to-send emails: plans "
            "different approaches, checks every key point is covered, and has an AI editor "
            "review the result.")

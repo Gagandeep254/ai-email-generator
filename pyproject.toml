@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ai-email-generator"
+name = "email-generator"
 version = "0.1.0"
 description = "AI agent that writes clear, ready-to-send emails from a few bullet points, checked for completeness, tone and length."
 readme = "README.md"
